@@ -47,7 +47,7 @@ A fault-tolerant, containerized cloud storage system featuring dynamic load bala
 
 ---
 
-## ⚡ Production-Level DevOps Upgrades
+## ⚡ Production-Level Upgrades
 
 The system was updated to align with enterprise production standards and 12-Factor App principles:
 
